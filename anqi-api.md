@@ -18,7 +18,7 @@
 ### 认证方式
 * 使用在HTTP Header 传入accessToken 的方式来验证调用方身份
    * HTTP Header 示例
-   ```
+```
 GET /v1/pingan/noPayRiskPropertyPolicies/10550003900150953229 HTTP/1.1
 Host: test-insurance.qiwocloud1.com
 Authorization: Bearer eyJhcGlLZXkiOiJhaTBDcmpsVGNCdmdwdnpkIiwidGltZXN0YW1wIjoxNDg3MzIwOTc3LCJ0b2tlbiI6IjUyNWM4YjI1NDFkNDQwY2QzYTJlMzdkMTI1YTYxNjYwZmE5YjQ4ZjYifQ
@@ -47,7 +47,7 @@ Authorization: Bearer 后面的字符是accessToken
 * Response Body
     * 所有API返回如下格式
 
-       ```
+```
 {
   "errorCode": 0,
   "errorMessage": "",
@@ -60,14 +60,14 @@ Authorization: Bearer 后面的字符是accessToken
 ### API 列表
 
 #### 1. 投保
-   ```
+```
 POST /v1/pingan/noPayRiskPropertyPolicies
 ```
 * 保单申请成功后，保单开始时间是第二天0点，结束时间是第二年的当天23点。
 * 示例
   * Request
 
-       ```
+ ```
        curl -X POST -H "Authorization: Bearer eyJhcGlLZXkiOiJhaTBDc..."  -H "Content-Type: application/json" -d '{
 	"applicantInfo":{   //投保人信息
 		"certificateNo": "362426198704017713", //证件号码
@@ -96,11 +96,11 @@ POST /v1/pingan/noPayRiskPropertyPolicies
         }
     ]
 }' "https://test-insurance.qiwocloud1.com/v1/pingan/noPayRiskPropertyPolicies"
-       ```
+```
 
   *  Response
 
-      ```
+ ```
  {
   "errorCode": 0,  //错误编码， 0表示没有错误
   "errorMessage": "", //错误信息
@@ -119,10 +119,10 @@ POST /v1/pingan/noPayRiskPropertyPolicies
         "applyResultDetail": [] //申请结果详情
      }
 }
-      ```
+```
 
 #### 2. 获取保单详情
-   ```
+```
 GET /v1/pingan/noPayRiskPropertyPolicies/{$policyNo}
 ```
 * 参数
@@ -137,7 +137,7 @@ GET /v1/pingan/noPayRiskPropertyPolicies/{$policyNo}
   *  Response
       
         成功：
-        ```
+```
  {
       "errorCode": 0,  //错误编码， 0表示没有错误
       "errorMessage": "", //错误信息
@@ -145,7 +145,7 @@ GET /v1/pingan/noPayRiskPropertyPolicies/{$policyNo}
             ....
        }
   }
-      ```
+```
 失败：
       ```
 {
