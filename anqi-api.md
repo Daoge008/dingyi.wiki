@@ -171,7 +171,7 @@ GET /v1/pingan/noPayRiskPropertyPolicies/{$policyNo}.pdf
   *  Response  
 
          成功：
-         ```
+```
 {
   "errorCode": 0,
   "errorMessage": "",
@@ -179,15 +179,15 @@ GET /v1/pingan/noPayRiskPropertyPolicies/{$policyNo}.pdf
       "returnPdfValue" :"JVBERi0xLjQKJ....." //base64编码后的保单pdf内容
    }
 }
-        ```
+```
        失败：
-       ```
+```
 {
   "errorCode": 1111,
   "errorMessage": "未查询到该合作伙伴的出单信息，请核对保单号！",
   "data": {}
 }
-       ```
+```
 
 #### 4. 注销保单 （已生效的保单不能注销）
    ```
