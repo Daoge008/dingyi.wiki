@@ -147,7 +147,7 @@ GET /v1/pingan/noPayRiskPropertyPolicies/{$policyNo}
   }
 ```
 失败：
-      ```
+```
 {
   "errorCode": 1111,
   "errorMessage": "查询数据为空",
