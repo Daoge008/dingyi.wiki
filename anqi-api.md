@@ -11,7 +11,7 @@
 
 ### 域名
 *  测试环境
-  * https://test-insurance.qiwocloud1.com
+   * https://test-insurance.qiwocloud1.com
 * 生产环境
   * https://insurance.qiwocloud1.com
 
@@ -163,14 +163,12 @@ GET /v1/pingan/noPayRiskPropertyPolicies/{$policyNo}.pdf
    * $policyNo，保单号，如 10550003900150953295。如传入其他字符，服务器将返回404。如格式正确，但系统没有此保单号，将返回200，errorCode=1111，data ={} 。
 * 示例
   * Request
-
        ```
        curl -X GET -H "Authorization: Bearer eyJhcGlLZXkiOiJhaTBDc..."  "https://test-insurance.qiwocloud1.com/v1/pingan/noPayRiskPropertyPolicies/10550003900150953295.pdf"
        ```
 
   *  Response  
-
-         成功：
+    成功：
 ```
 {
   "errorCode": 0,
@@ -180,7 +178,7 @@ GET /v1/pingan/noPayRiskPropertyPolicies/{$policyNo}.pdf
    }
 }
 ```
-       失败：
+    失败：
 ```
 {
   "errorCode": 1111,
