@@ -187,7 +187,7 @@ GET /v1/pingan/noPayRiskPropertyPolicies/{$policyNo}.pdf
   "errorMessage": "未查询到该合作伙伴的出单信息，请核对保单号！",
   "data": {}
 }
-  ```
+       ```
 
 #### 4. 注销保单 （已生效的保单不能注销）
    ```
